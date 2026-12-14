@@ -2,7 +2,7 @@
   "Author": "Asphodel",
   "Name": "Dote All",
   "InternalName": "DoteAll",
-  "AssemblyVersion": "1.0.0.0",
+  "AssemblyVersion": "1.0.0.1",
   "Description": "Keep a list of characters you always want to dote on, then dote everyone on it who is nearby with a single /doteall. Add people from the right-click menu, your current or focus target, or by typing Name@World.",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 15,
