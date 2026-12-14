@@ -1,0 +1,16 @@
+{
+    "Name": "Dote All",
+    "Author": "Asphodel",
+    "Description": "Keep a list of characters you always want to dote on, then dote everyone on it who is nearby with a single /doteall. Add people from the right-click menu, your current or focus target, or by typing Name@World.",
+    "Punchline": "Dote on all your favorite people before you leave the venue.",
+    "InternalName": "DoteAll",
+    "RepoUrl": "https://github.com/bimilbimil/DoteAll",
+    "IconUrl": "https://raw.githubusercontent.com/bimilbimil/DoteAll/main/doteall.png",
+    "Tags": [ "dote", "emote", "social", "venue", "rp", "utility" ],
+    "CategoryTags": [ "Social", "Utility" ],
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "HasConfigUi": true,
+    "HasMainUi": true
+}
